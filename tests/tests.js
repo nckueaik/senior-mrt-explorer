@@ -151,7 +151,7 @@ await test('徽章：有內容的站全部去過才解鎖該線', () => {
 });
 
 await test('被竄改的備份連結：數字欄位擋掉程式碼、電話只留數字', async () => {
-  const evil = { ...defaultState(), round: '<img src=x onerror=alert(1)>', familyPhone: '"><script>x</script>09',
+  const evil = { ...defaultState(), homeStation: 5, round: '<img src=x onerror=alert(1)>', familyPhone: '"><script>x</script>09',
     visits: [{ station: '淡水', date: '<b>', round: 'x', photoId: 'javascript:1' }, 'junk'],
     inProgress: { station: '淡水', stage: '<x>', rerollsLeft: '<svg onload=1>' }, badges: [{ id: 'a', label: 1 }] };
   const back = await decodeBackup(await encodeBackup(evil));
@@ -160,6 +160,7 @@ await test('被竄改的備份連結：數字欄位擋掉程式碼、電話只�
   eq(back.visits, [{ station: '淡水', spot: '', spotName: '', date: '', round: 1, points: 0, photoId: null }]);
   eq([back.inProgress.stage, back.inProgress.rerollsLeft], ['drawn', 0]);
   eq(back.badges, [{ id: 'a', label: '', date: '' }]);
+  eq(back.homeStation, '');
 });
 
 // ---------- 輸出 ----------

@@ -5,7 +5,7 @@ export function defaultState() {
   return {
     v: 1,
     setupDone: false,
-    homeStation: '台北橋',
+    homeStation: '',     // 第一次設定時選擇
     nickname: '',
     familyPhone: '',
     pinHash: '',
@@ -76,7 +76,7 @@ export function sanitize(d) {
   return {
     v: 1,
     setupDone: true,
-    homeStation: str(d.homeStation, 20) || '台北橋',
+    homeStation: str(d.homeStation, 20),
     nickname: str(d.nickname, 20),
     familyPhone: str(d.familyPhone, 200).replace(/[^\d+\-() ]/g, '').slice(0, 20),
     round: int(d.round, 1, 999, 1),

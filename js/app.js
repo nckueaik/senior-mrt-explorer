@@ -32,10 +32,16 @@ const currentSpot = () => spotFor(stationData(state.inProgress.station), state.r
 
 // 家站下拉選單：依路線分組
 function stationOptions() {
-  return Object.entries(network.lines).map(([line, info]) => {
+  const placeholder = state.homeStation ? '' : '<option value="" disabled selected>請選擇</option>';
+  return placeholder + Object.entries(network.lines).map(([line, info]) => {
     const names = [...new Set(Object.values(network.services).filter(v => v.line === line).flatMap(v => v.stations))];
     return `<optgroup label="${esc(info.name)}">${names.map(s => `<option value="${esc(s)}" ${s === state.homeStation ? 'selected' : ''}>${esc(s)}</option>`).join('')}</optgroup>`;
   }).join('');
+}
+
+// 家站不在路網裡（例如被改過的備份）：回到第一次設定重選，紀錄保留
+function checkHome(s) {
+  return !s.setupDone || fares.stations.includes(s.homeStation) ? s : { ...s, homeStation: '', setupDone: false };
 }
 
 function commit(next) {
@@ -108,7 +114,7 @@ const screens = {
       <p>請家人陪長輩一起完成。這些資料只存在這支手機裡。</p>
       <form data-form="setup" class="stack">
         <label class="field">怎麼稱呼長輩？<input type="text" name="nickname" value="${esc(state.nickname)}" placeholder="例如：阿公阿嬤"></label>
-        <label class="field">家附近的捷運站<select name="homeStation">${stationOptions()}</select></label>
+        <label class="field">家附近的捷運站<select name="homeStation" required>${stationOptions()}</select></label>
         <label class="field">家人電話（一鍵撥打用）<input type="tel" name="familyPhone" value="${esc(state.familyPhone)}" inputmode="tel"></label>
         <label class="field">家人密碼（4 位數字，進入家人設定用）<input type="password" name="pin" inputmode="numeric" pattern="\\d{4}" maxlength="4" required></label>
         <button class="primary big" type="submit">完成設定</button>
@@ -437,7 +443,7 @@ const actions = {
   },
   doRestore: () => {
     const { state: next } = store.restore(state, view.backup);
-    commit(next);
+    commit(checkHome(next));
     history.replaceState(null, '', location.pathname);
     go('home');
   },
@@ -493,7 +499,7 @@ async function init() {
   [network, fares, layout, spots] = await Promise.all(['data/network.json', 'data/fares.json', 'data/map-layout.json', 'data/spots.json'].map(get));
   // 家站改變或內容移除時，清掉無效的進行中探險
   if (state.inProgress && !spots.stations[state.inProgress.station]) commit({ ...state, inProgress: null });
-  if (!fares.stations.includes(state.homeStation)) commit({ ...state, homeStation: '台北橋' });
+  if (checkHome(state) !== state) commit(checkHome(state));
 
   const m = location.hash.match(/^#restore=(.+)$/);
   if (m) {
