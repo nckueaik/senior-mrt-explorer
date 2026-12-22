@@ -166,7 +166,7 @@
   },
   "中正紀念堂": {
    "draft": true,
-   "hint": "藍屋頂白牆的大廣場，每個整點有衛兵交接",
+   "hint": "藍屋頂白牆的大廣場，整點可以看儀隊在戶外操槍",
    "spots": [{
     "id": "cks-hall",
     "name": "中正紀念堂",
@@ -181,10 +181,10 @@
     "closedDays": [],
     "hours": "紀念堂 09:00–18:00；園區清晨到晚上",
     "fee": "免費",
-    "desc": "中正紀念堂有藍色屋頂、白色牆面，前面是很大的自由廣場，兩旁是國家戲劇院和音樂廳。\n紀念堂內每個整點有衛兵交接儀式，園區裡的池塘有很多錦鯉，樹下有長椅可以休息。",
+    "desc": "中正紀念堂有藍色屋頂、白色牆面，前面是很大的自由廣場，兩旁是國家戲劇院和音樂廳。\n儀隊 2024 年起不在堂內交接了，改成每天 9 點到 5 點整點在堂前的民主大道戶外展示，約 15 分鐘，下雨取消。\n園區裡的池塘有很多錦鯉，樹下有長椅可以休息。",
     "image": {"src": "img/cks-hall.jpg", "author": "AngMoKio", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Memorial_Hall_2009_amk.JPG"},
-    "verify": ["衛兵交接目前是否仍在館內舉行", "5 號出口有無電梯", "紀念堂電梯位置"],
-    "sources": ["https://hchs.tp.edu.tw/hujiang/file/ad2/臺北TOP全民國防景點導覽地圖.pdf"]
+    "verify": ["儀隊戶外展示目前的時間與地點", "5 號出口有無電梯", "紀念堂電梯位置"],
+    "sources": ["https://hchs.tp.edu.tw/hujiang/file/ad2/臺北TOP全民國防景點導覽地圖.pdf", "https://news.pts.org.tw/article/704715"]
    }],
    "foods": [
     {"name": "南門市場熟食攤", "mapQuery": "南門市場", "price": "每人 200 元內", "where": "2 號出口附近", "hours": "白天", "closed": "週一（待核對）", "phone": "", "note": "2023 年改建重新開幕，老字號攤商多", "sources": ["https://supertaste.tvbs.com.tw/travel/343106"]},
@@ -271,6 +271,165 @@
    "foods": [
     {"name": "可口魚丸", "mapQuery": "可口魚丸 淡水 中正路232號", "price": "每人約 100 元內", "where": "中正路 232 號（老街上）", "hours": "待核對（各來源不一）", "closed": "", "phone": "", "note": "有資料說目前只能外帶，請核對是否有座位", "sources": ["https://bunnyann.tw/freshwater/"]},
     {"name": "淡水文化阿給", "mapQuery": "淡水文化阿給 真理街", "price": "每人約 100 元內", "where": "真理街 6-4 號", "hours": "平日 06:30–18:00，假日到 19:30", "closed": "", "phone": "", "note": "真理街是上坡，慢慢走", "sources": ["https://gofunit.com/淡水小吃/"]}
+   ]
+  },
+  "民權西路": {
+   "draft": true,
+   "hint": "以前專賣外國貨的老市場，現在一條巷子吃到飽",
+   "spots": [{
+    "id": "qingguang-market",
+    "name": "晴光市場・雙城街",
+    "exit": "9 號出口",
+    "elevator": "",
+    "walkMin": 9,
+    "route": "出站後往中山北路三段、農安街方向走，進農安街 2 巷就是晴光市場",
+    "mapQuery": "晴光市場",
+    "access": "市場巷子平坦但窄，機車多，請靠邊慢走",
+    "toilet": "待核對",
+    "setting": "semi",
+    "closedDays": [],
+    "hours": "多數店家約 10:00–19:30",
+    "fee": "免費",
+    "desc": "晴光市場早年是台北最大的「舶來品」市場，現在還有不少珠寶店、服飾店，旁邊雙城街一帶有婚紗街。\n巷子裡整排都是小吃攤：現烤紅豆餅、甜不辣、芋粿，邊走邊看邊吃，逛累了再坐下來吃一碗麵。",
+    "verify": ["9 號出口有無電梯、步行分鐘", "市場內或附近廁所位置", "各攤現在的營業時間"],
+    "sources": ["https://www.funliday.com/posts/?p=77557", "https://smiletaiwan.cw.com.tw/article/7076"]
+   }],
+   "foods": [
+    {"name": "晴光意麵", "mapQuery": "晴光意麵 農安街2巷18號", "price": "每人約 100 元內（待核對）", "where": "農安街 2 巷 18 號（市場 9 號店面），走路約 9 分鐘（Google 地圖估計，從捷運站）", "hours": "10:00–19:30", "closed": "待核對", "phone": "", "note": "可點湯意麵，麵條軟、好入口；人行道上有許多座位", "sources": ["https://www.funliday.com/posts/?p=77557"]},
+    {"name": "山豬蛋餅", "mapQuery": "山豬蛋餅 農安街2巷", "price": "每人約 100 元內（待核對）", "where": "農安街 2 巷 20 之 31 號，走路約 9 分鐘（Google 地圖估計，從捷運站）", "hours": "10:00–15:30", "closed": "週一", "phone": "", "note": "蛋餅皮軟、好入口，店內有座位", "sources": ["https://www.funliday.com/posts/?p=77557"]},
+    {"name": "黃記魯肉飯", "mapQuery": "黃記魯肉飯 中山北路二段183巷28號", "price": "每人約 100 元內（待核對）", "where": "中山北路二段 183 巷 28 號，走路約 10 分鐘（Google 地圖估計，從捷運站）", "hours": "11:30–20:20", "closed": "週一、週四", "phone": "", "note": "必比登推介，魯肉飯軟嫩好入口；內用、外帶分開叫號", "sources": ["https://www.funliday.com/posts/?p=77557"]}
+   ]
+  },
+  "南勢角": {
+   "draft": true,
+   "hint": "不用出國，一條街就吃得到緬甸和雲南的味道",
+   "spots": [{
+    "id": "huaxin-street",
+    "name": "華新街（緬甸街）",
+    "exit": "4 號出口（待核對）",
+    "elevator": "",
+    "walkMin": 8,
+    "route": "出站後沿興南路一段走到華新街口，約 8 分鐘（Google 地圖估計，從捷運站）；店家在街裡面，要再走幾分鐘",
+    "mapQuery": "中和 華新街 緬甸街",
+    "access": "街道平坦，店家騎樓高低不一，請注意腳下",
+    "toilet": "待核對",
+    "setting": "outdoor",
+    "closedDays": [],
+    "hours": "多數店家早上到傍晚，早餐店較早收",
+    "fee": "免費",
+    "desc": "華新街住了很多從緬甸回來的華僑，大家叫它「緬甸街」。招牌上有看不懂的緬甸文，還有賣南洋食材的雜貨店（待核對）。\n早上可以吃雲南的豌豆粉米線，中午來一盤南洋咖哩飯，像出國一趟。",
+    "verify": ["出口編號與電梯", "店家離站 11～12 分鐘，超過 10 分鐘上限，請確認長輩走得動", "附近廁所位置"],
+    "sources": ["https://supertaste.tvbs.com.tw/pack/347133", "https://newtaipei.travel/zh-tw/diary/detail/2841"]
+   }],
+   "foods": [
+    {"name": "雲南口味", "mapQuery": "雲南口味 華新街48號", "price": "每人約 100 元內（待核對）", "where": "華新街 48 號，走路約 12 分鐘（Google 地圖估計，從捷運站）", "hours": "週五至週日 07:00–13:00", "closed": "週一至週四", "phone": "", "note": "豌豆粉配米線，軟嫩好入口；只開週末早上", "sources": ["https://supertaste.tvbs.com.tw/pack/347133"]},
+    {"name": "旺旺來亞洲咖哩屋", "mapQuery": "旺旺來亞洲咖哩屋 華新街23號", "price": "每人約 150 元內（待核對）", "where": "華新街 23 號，走路約 11 分鐘（Google 地圖估計，從捷運站）", "hours": "待核對", "closed": "待核對", "phone": "", "note": "咖哩飯；建議點燉得較軟的咖哩雞（待核對）", "sources": ["https://supertaste.tvbs.com.tw/pack/347133"]}
+   ]
+  },
+  "中山": {
+   "draft": true,
+   "hint": "日本時代的小學校舍，現在裡面放的是新潮藝術",
+   "spots": [{
+    "id": "moca-taipei",
+    "name": "台北當代藝術館＋赤峰街老巷",
+    "exit": "中山地下街 R4 出口",
+    "elevator": "",
+    "walkMin": 4,
+    "route": "沿中山地下街走到 R4 出口，出站再走約 1 分鐘就到藝術館；看完往赤峰街巷子散步",
+    "mapQuery": "台北當代藝術館",
+    "access": "大半路段在地下街，下雨也好走；赤峰街巷子窄，有機車",
+    "toilet": "館內有廁所（待核對）",
+    "setting": "indoor",
+    "closedDays": [1],
+    "hours": "週二至週日 10:00–18:00",
+    "fee": "65 歲以上憑證免費（本國籍）",
+    "desc": "當代藝術館是日治時期的「建成小學校」，紅磚老房子裡放的卻是新潮的當代藝術，展覽每隔幾個月換一次。\n看完往赤峰街、心中山線形公園走走，以前是賣機車零件的老街，現在老房子裡開了很多咖啡店和小店。",
+    "verify": ["R4 出口有無電梯", "目前展覽內容", "館內廁所與電梯"],
+    "sources": ["https://www.storm.mg/lifestyle/11190150", "https://smiletaiwan.cw.com.tw/article/7083"]
+   }],
+   "foods": [
+    {"name": "阿田麵", "mapQuery": "阿田麵 赤峰街44巷20號", "price": "全套陽春麵 70 元", "where": "赤峰街 44 巷 20 號，走路約 7 分鐘（Google 地圖估計，從捷運站）", "hours": "週一至週五 10:00–15:00", "closed": "週六、週日", "phone": "", "note": "老字號陽春麵，麵條軟、湯清；座位待核對", "sources": ["https://supertaste.tvbs.com.tw/food/346312"]},
+    {"name": "面線町", "mapQuery": "面線町 赤峰街49巷25號", "price": "每人約 100～200 元（待核對）", "where": "赤峰街 49 巷 25 號 1 樓，走路約 4 分鐘（Google 地圖估計，從捷運站）", "hours": "11:30–19:30", "closed": "週二", "phone": "", "note": "麵線軟嫩好入口；座位待核對", "sources": ["https://supertaste.tvbs.com.tw/food/346312"]}
+   ]
+  },
+  "南京三民": {
+   "draft": true,
+   "hint": "百年修火車的大工廠，假日還能坐上藍色老火車",
+   "spots": [{
+    "id": "national-railway-museum",
+    "name": "國家鐵道博物館（台北機廠）",
+    "exit": "待核對",
+    "elevator": "",
+    "walkMin": 10,
+    "route": "出站後往市民大道五段方向走（出口與走法待核對）",
+    "mapQuery": "國家鐵道博物館",
+    "access": "園區很大、地面平坦，要走的路比較多，可以邊走邊休息",
+    "toilet": "待核對",
+    "setting": "semi",
+    "closedDays": [1],
+    "hours": "09:30–17:00；藍皮列車週六、週日與國定假日 10:00–16:00",
+    "fee": "常態展區免費；柴電工場全票 100 元、藍皮列車全票 150 元（長輩優待票待核對）",
+    "desc": "這裡是台鐵用了將近一百年的台北機廠，專門修理火車，2025 年改成國家鐵道博物館。柴電工場裡停著一整排修好的老火車。\n假日可以坐藍皮普通車在園區裡走一小段，每班 50 個座位，可以提前 7 天上網預約。",
+    "verify": ["最近出口編號、有無電梯、步行分鐘", "65 歲以上優待票價（柴電工場、藍皮列車）", "園區廁所與休息座位"],
+    "sources": ["https://smiletaiwan.cw.com.tw/article/8364", "https://curly.com.tw/taiwan-museum/", "https://city.gvm.com.tw/article/123190"]
+   }],
+   "foods": [
+    {"name": "王記餃子舖", "mapQuery": "王記餃子舖 南京東路五段250巷", "price": "每人約 100 元內（待核對）", "where": "南京東路五段 250 巷一帶，走路約 5 分鐘（Google 地圖估計，從捷運站）", "hours": "待核對", "closed": "待核對", "phone": "", "note": "水餃軟嫩好入口；巷子沒有人行道，店小、座位少（待核對）", "sources": ["https://vocus.cc/article/68871fadfd89780001368c42"]},
+    {"name": "黎記牛肉麵", "mapQuery": "黎記牛肉麵 八德路四段", "price": "每人約 150～200 元（待核對）", "where": "八德路四段一帶，走路約 4 分鐘（Google 地圖估計，從捷運站）", "hours": "待核對", "closed": "待核對", "phone": "", "note": "牛肉麵；牛肉軟不軟待核對，也可以只點湯麵", "sources": ["https://vocus.cc/article/68871fadfd89780001368c42"]}
+   ]
+  },
+  "公館": {
+   "draft": true,
+   "hint": "大學旁邊的老市場，一樓攤販藏著排隊名店",
+   "spots": [{
+    "id": "shuiyuan-market",
+    "name": "水源市場・公館商圈",
+    "exit": "待核對",
+    "elevator": "",
+    "walkMin": 2,
+    "route": "出站就在羅斯福路四段上，水源市場就在路邊（出口待核對）",
+    "mapQuery": "水源市場",
+    "access": "市場一樓平坦；商圈人多，請慢慢走",
+    "toilet": "待核對",
+    "setting": "indoor",
+    "closedDays": [1],
+    "hours": "多數攤位週二至週日白天；週一多休",
+    "fee": "免費",
+    "desc": "水源市場就在台大旁邊，一樓除了賣菜，還有好幾家排隊名攤：每天限量 300 顆的山東包子、秤斤賣的紫米芋頭糕、現炒燴飯。\n逛完市場可以在公館商圈走走，找一攤坐下來吃碗燴飯。",
+    "verify": ["最近出口與有無電梯", "市場廁所位置", "週一實際休市情況"],
+    "sources": ["https://supertaste.tvbs.com.tw/pack/348817"]
+   }],
+   "foods": [
+    {"name": "龍記炒燴", "mapQuery": "水源市場 龍記炒燴", "price": "多數 135 元內", "where": "水源市場 1 樓 32 號攤，走路約 2 分鐘（Google 地圖估計，從捷運站）", "hours": "週二至週日 12:00–15:00、17:00–20:00", "closed": "週一", "phone": "", "note": "燴飯軟嫩好入口，座位待核對", "sources": ["https://supertaste.tvbs.com.tw/pack/348817"]},
+    {"name": "祥記台式快炒", "mapQuery": "水源市場 祥記台式快炒", "price": "每人約 150 元內（待核對）", "where": "水源市場 1 樓 62 號攤，走路約 2 分鐘（Google 地圖估計，從捷運站）", "hours": "週二至週日 11:00–15:00、17:00–20:00", "closed": "週一", "phone": "", "note": "招牌滑蛋燴飯，軟嫩好入口；座位待核對", "sources": ["https://supertaste.tvbs.com.tw/pack/348817"]},
+    {"name": "賢夫美食（紫米芋頭糕）", "mapQuery": "水源市場 賢夫美食", "price": "秤斤計價（待核對）", "where": "水源市場 1 樓 79 號攤，走路約 2 分鐘（Google 地圖估計，從捷運站）", "hours": "週二至週六 10:00–18:00，週日 10:30–18:00", "closed": "週一", "phone": "", "note": "芋頭糕口感鬆軟，外帶回家當點心", "sources": ["https://supertaste.tvbs.com.tw/pack/348817"]}
+   ]
+  },
+  "台大醫院": {
+   "draft": true,
+   "hint": "老銀行的大金庫裡，住著好幾隻恐龍",
+   "spots": [{
+    "id": "ntm-landbank",
+    "name": "土銀展示館（恐龍與金庫）＋二二八公園",
+    "exit": "4 號出口",
+    "elevator": "",
+    "walkMin": 4,
+    "route": "出站就是二二八和平公園，穿過公園到襄陽路，台博館對面就是土銀展示館",
+    "mapQuery": "國立臺灣博物館 土銀展示館",
+    "access": "公園平坦，有很多長椅",
+    "toilet": "公園與館內有廁所（待核對）",
+    "setting": "indoor",
+    "closedDays": [1],
+    "hours": "09:30–17:00",
+    "fee": "全票 30 元（含台博館本館）；65 歲以上平日免費（待核對）",
+    "desc": "土銀展示館以前是日本勸業銀行，石柱高大氣派。裡面有巨大的恐龍骨架，還可以走進以前銀行的金庫看看。\n同一張票可以去對面的台博館本館，看完在二二八公園的池塘邊坐坐，喝一杯酸梅湯。",
+    "verify": ["65 歲以上是否免費或優待", "館內電梯", "金庫目前是否開放"],
+    "sources": ["https://travel.yam.com/article/129244", "https://www.storm.mg/lifestyle/11190150"]
+   }],
+   "foods": [
+    {"name": "北北車魯肉飯", "mapQuery": "北北車魯肉飯 公園路20巷21號", "price": "每人約 100 元內（待核對）", "where": "公園路 20 巷 21 號，走路約 5 分鐘（Google 地圖估計，從捷運站）", "hours": "打烊約 19:00（待核對）", "closed": "待核對", "phone": "", "note": "魯肉飯軟嫩好入口；座位待核對", "sources": ["https://www.google.com/maps/search/北北車魯肉飯"]},
+    {"name": "老台客食麵", "mapQuery": "老台客食麵 懷寧街42號", "price": "每人約 100～150 元（待核對）", "where": "懷寧街 42 號，走路約 6 分鐘（Google 地圖估計，從捷運站）", "hours": "打烊約 21:00（待核對）", "closed": "待核對", "phone": "", "note": "台式湯麵，可點軟的湯麵；座位待核對", "sources": ["https://www.google.com/maps/search/老台客食麵"]},
+    {"name": "公園號酸梅湯", "mapQuery": "公園號酸梅湯", "price": "一杯數十元（待核對）", "where": "二二八公園側門外，走路約 5 分鐘（Google 地圖估計，從捷運站）", "hours": "待核對", "closed": "待核對", "phone": "", "note": "老字號酸梅湯，外帶為主，可帶到公園坐著喝", "sources": ["https://uptogo.com.tw/美食/臺大醫院美食/"]}
    ]
   }
  }
